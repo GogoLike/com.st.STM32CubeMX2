@@ -21,6 +21,9 @@
     <screenshot type="default">
       <image>https://raw.githubusercontent.com/GogoLike/com.st.STM32CubeMX2/master/screenshot.png</image>
     </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/GogoLike/com.st.STM32CubeMX2/master/screenshot2.png</image>
+    </screenshot>
   </screenshots>
   <releases>
     <release version="1.2.0" date="2026-11-02"/>
